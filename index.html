@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>为我的爱人制作的解谜游戏</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <div id="scene-room1" class="scene active" style="background-image: url('assets/room1.jpg');">
+        <img id="key-object" class="object" src="assets/key.png" style="left: 100px; top: 400px; width: 60px;">
+        <img id="door-object" class="object" src="assets/door.png" style="left: 650px; top: 200px; width: 150px; height: 300px;">
+    </div>
+
+    <div id="scene-room2" class="scene" style="background-image: url('assets/room2.jpg');">
+        <div id="box-container" class="object" style="left: 300px; top: 350px; width: 100px; height: 100px;">
+            <img id="box-object" src="assets/box.png" style="width: 100%;">
+        </div>
+        <img id="paper-object" class="object" src="assets/paper.png" style="left: 500px; top: 300px; width: 50px;">
+    </div>
+
+    <div id="inventory">
+        <div class="inventory-slot"></div>
+    </div>
+
+    <div id="message-box"></div>
+</div>
+
+<div id="surprise-screen" class="hidden">
+    <img src="assets/surprise.jpg" alt="Surprise!">
+    <p>恭喜你解开了所有谜题！这是给你的惊喜！</p>
+    </div>
+
+
+<script src="js/game.js"></script>
+
+</body>
+</html>
